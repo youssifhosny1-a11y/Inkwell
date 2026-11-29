@@ -1,0 +1,47 @@
+{
+  "type": "diff",
+  "version": "10",
+  "dialect": "postgres",
+  "id": "8434c4f2-cc1f-47cd-b820-785e043e0cf7",
+  "prevIds": [
+    "6e46cdaa-a555-483c-a8e5-88a324e07e2a"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "posts",
+        "image_url"
+      ],
+      "writes": [
+        "s|col|public.posts.image_url",
+        "n|col|public.posts.image_url",
+        "e|col|public.posts.image_url"
+      ],
+      "reads": [
+        "n|tbl|public.posts",
+        "n|sch|public"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "posts",
+        "name": "image_url",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    }
+  ]
+}
